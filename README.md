@@ -51,11 +51,16 @@ POST /auth/login
 
 Body:
 
-Demo credentials
+### Demo credentials
 
-username: admin
-password: 1234
+Para probar la autenticación puedes usar las siguientes credenciales de demostración:
 
+```json
+{
+  "username": "admin",
+  "password": "1234"
+}
+```
 Respuesta:
 
 {

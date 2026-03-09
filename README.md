@@ -51,10 +51,10 @@ POST /auth/login
 
 Body:
 
-{
-"username": "admin",
-"password": "1234"
-}
+Demo credentials
+
+username: admin
+password: 1234
 
 Respuesta:
 
